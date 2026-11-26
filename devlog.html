@@ -2,9 +2,11 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Devlogs officiels de Flexarion : notes de développement sur notre Battle Royale spatial Orbital Breach, physique en apesanteur et zone dynamique.">
     <link rel="icon" href="favicon/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css">
-    <title>Flexarion — Devlog</title>
+    <title>Flexarion — Devlog d'Orbital Breach</title>
 </head>
 <body>
 <header>
@@ -22,7 +24,24 @@
 </nav>
 </header>
 <main>
-    <!-- Contenu de la page Devlog à ajouter ici -->
+    <section class="devlog-header">
+        <h1>Devlog Flexarion</h1>
+        <p>Retours d'expérience, choix techniques et avancées de production autour d'<strong>Orbital Breach</strong>, notre Battle Royale spatial.</p>
+    </section>
+
+    <article class="devlog-post">
+        <h2>Devlog #1 — Concevoir l'inertie et la lisibilité dans un Battle Royale spatial</h2>
+        <p class="post-meta">Publié par l'équipe Flexarion • Catégorie : Gameplay &amp; Physique</p>
+        <p>Dans un jeu de tir spatial multijoueur, une apesanteur trop pure peut vite devenir frustrante si le joueur perd ses repères visuels ou met dix secondes à s'arrêter. Pour <strong>Orbital Breach</strong>, nous avons calibré un mode de stabilisation assistée qui coupe automatiquement la dérive latérale dès que les propulseurs sont relâchés, tout en conservant le momentum lors des boosts d'esquive.</p>
+        <p>Nous avons également travaillé la lisibilité des distances autour des astéroïdes : marqueurs de menace, traînées de réacteurs et repères d'altitude relative permettent de lire une embuscade à 360 degrés sans alourdir l'interface.</p>
+    </article>
+
+    <article class="devlog-post">
+        <h2>Devlog #2 — Remplacer le cercle classique par une tempête orbitale en 3D</h2>
+        <p class="post-meta">Publié par l'équipe Flexarion • Catégorie : Level Design &amp; Systèmes</p>
+        <p>Plutôt qu'une simple zone au sol qui rétrécit en 2D, notre Battle Royale se déroule dans un volume orbital riche en structures. La zone sûre se contracte vers un secteur central de la ceinture d'astéroïdes, forçant les escouades à quitter les zones périphériques isolées pour converger vers les épaves les plus disputées.</p>
+        <p>Prochaine étape : affiner le rythme des phases de contraction et tester l'équilibrage des points de ravitaillement entre les parties calmes et les affrontements rapprochés.</p>
+    </article>
 </main>
 <footer class="footer">
     <ul>
